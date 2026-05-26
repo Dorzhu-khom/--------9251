@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+  
+let num = 4;//11
+let fac = 1; 
+for (let i = 1; i <= num; i++) { 
+    fac *= i; 
+}
+console.log(fac); 
+
+let arr2= [];//12
+for (let i2 = 10; i2 >= 1; i2--) {
+    arr2.push(i2);
+}
+console.log(arr2); 
+
+let arr3 = [1, -2, 3, -1, -2, 5, 0, 7];//13
+let sum3 = 0;
+for (let i3 = 0; i3 < arr3.length; i3++) {
+    if (arr3[i3] > 0) {
+        sum3 += arr3[i3];
+    }
+}
+console.log(sum3); 
+
+let arr4 = [10, 20, 30, 50, 235, 3000];//14
+for (let i4 = 0; i4 < arr4.length; i4++) {
+    let di4 = String(arr4[i4])[0]; 
+    if (di4 === '1' || di4 === '2' || di4 === '5') {
+        console.log(arr4[i4]);
+    }
+}
+     
+let arr5 = [1, 2, 3, 4, 5];//15
+arr5.reverse();
+console.log(arr5); 
+</script>
+</head>
+<body>
+    
+</body>
+</html>

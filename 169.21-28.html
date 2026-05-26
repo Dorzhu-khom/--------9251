@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        let obj = {//21 и 22
+  employee1: 100,employee2: 200,
+  employee3: 300,employee4: 400,
+  employee5: 500,employee6: 600,
+  employee7: 700,
+};
+for (let key in obj) {
+  if (obj[key] <= 400) {
+    obj[key] = obj[key] * 1.1;
+}
+}
+console.log(obj);
+
+let arr01 = [1, 2, 3, 4, 5];//23
+let arr02 = [6, 7, 8, 9, 10];
+let obj01 = {};
+for (let i1 = 0; i1 < arr01.length; i1++) {
+  obj01[arr01[i1]] = arr02[i1];
+}
+console.log(obj01);
+
+let obj2 = {1: 6, 2: 7, 3: 8, 4: 9, 5: 10};//24
+let Key2 = 0;
+let Value2 = 0;
+for (let key2 in obj2) {
+  Key2 += Number(key2);
+  Value2 += obj2[key2];
+}
+let res2 = Key2 / Value2;
+console.log(res2); 
+
+let obj3 = {'a': 1, 'b': 2, 'c': 3, 'd': 4, 'e': 5};//25
+let key3 = Object.keys(obj3);
+let value3 = Object.values(obj3);
+console.log(key3);  
+console.log(value3);
+
+let obj4 = {//26
+  1: 125, 2: 225, 3: 128,
+  4: 356, 5: 145, 6: 281,
+  7: 452,
+};
+let res4 = [];
+for (let key4 in obj4) {
+  let value4 = obj4[key4];
+  let di = String(value4)[0];
+  if (di === '1' || di === '2') {
+    res4.push(value4);
+  }
+}
+console.log(res4);
+
+let arr5 = ['a', 'b', 'c', 'd', 'e'];//27
+let obj5 = {};
+for (let i5 = 0; i5 < arr5.length; i5++) {
+  obj5[i5 + 1] = arr5[i5];
+}
+console.log(obj5);
+
+let arr6 = ['a', 'b', 'c', 'd', 'e'];//28
+let obj6 = {};
+for (let i6 = 0; i6 < arr6.length; i6++) {
+  obj6[arr6[i6]] = i6 + 1;
+}
+console.log(obj6);
+
+
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

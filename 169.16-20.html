@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        let arr = [0, 1, 2, 3, 4, 8, 6];//16
+for (let i = 0; i < arr.length; i++) {
+    if (arr[i] === i) {
+        console.log(arr[i]);
+    }
+}
+
+let arr1 = [1, 2, 3, 4, 5];//17
+for (let i1 = 0; i1 < arr1.length; i1++) {
+    document.write(arr1[i1] + '<br>');
+}
+
+let arr2 = [1, 2, 3, 4, 5];//18
+for (let i2 = 0; i2 < arr2.length; i2++) {
+    document.write('<p>' + arr2[i2] + '</p>');
+}
+
+let day3 = ['Понедельник', 'Вторник', 'Среда', 'Четверг', 'Пятница', 'Суббота', 'Воскресенье'];
+for (let i3 = 0; i3 < day3.length; i3++) {//19
+    if (i3 === 5 || i3 === 6) {
+        document.write('<b>' + day3[i3] + '</b><br>');
+    } else {
+        document.write(day3[i3] + '<br>');
+    }
+}
+
+let day4 = ['Понедельник', 'Вторник', 'Среда', 'Четверг', 'Пятница', 'Суббота', 'Воскресенье'];
+let day4_1= 6; //20
+
+for (let i4 = 0; i4 < day4.length;i4++) {
+    if (i4 === day4_1) {
+        document.write('<i>' + day4[i4] + '</i><br>');
+    } else {
+        document.write(day4[i4] + '<br>');
+    }
+}
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

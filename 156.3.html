@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>104</title>
+<script>
+let arr = [5, 7, 3, 9, 3, 1];
+let position = -1;
+let index = 0;
+
+for (let num of arr) {
+    if (num === 3) {
+        position = index;
+        break;
+    }
+    index++;
+}
+
+console.log(position);
+</script>
+</head>
+</html>
